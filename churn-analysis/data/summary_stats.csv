@@ -1,0 +1,9 @@
+total_customers,7043
+churned,1490
+retained,5553
+churn_rate,21.2%
+avg_monthly_charge_churned,$71.79
+avg_monthly_charge_retained,$68.32
+mrr_lost_per_month,"$106,966"
+top_churn_contract,Month-to-month
+top_churn_internet,Fiber optic
